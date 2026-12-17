@@ -16,3 +16,22 @@ links.forEach(link => {
         nav.classList.remove('active');
     });
 });
+
+
+// MODAL TRACKBEAT
+
+const abrirTrackBeat = document.getElementById('abrir-trackbeat');
+const modalTrackBeat = document.getElementById('modal-trackbeat');
+const fecharTrackBeat = document.getElementById('fechar-trackbeat');
+
+// Abrir janela
+abrirTrackBeat.addEventListener('click', () => {
+    modalTrackBeat.classList.add('ativo');
+    modalTrackBeat.setAttribute('aria-hidden', 'false');
+});
+
+// Fechar janela
+fecharTrackBeat.addEventListener('click', () => {
+    modalTrackBeat.classList.remove('ativo');
+    modalTrackBeat.setAttribute('aria-hidden', 'true');
+});
