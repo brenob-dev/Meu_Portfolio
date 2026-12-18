@@ -161,7 +161,7 @@ html {
 main{
     background-color: #050D0C;
     color: #FFFFFF;
-        padding-top: 80px;
+    padding-top: 80px;
 
     min-height: calc(100vh - 80px);
 }
@@ -169,20 +169,25 @@ main{
 #hero-container{
     height: calc(100vh - 80px);
     display: flex;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(83, 191, 74, 0.12), transparent 55%),
+        #040d0c;
 }
-
-/*Lado Esquerdo*/
 
 section {
     scroll-margin-top: 80px; /* mesma altura do #header */
 }
 
+/*Conteúdo centralizado*/
+
 #hero-left{
-    background-color: #040d0c;
+    flex: 1;
+    background-color: transparent;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    text-align: justify;
+    align-items: center;
+    text-align: center;
 
     padding: 0 80px;
     gap: 10px;
@@ -209,26 +214,27 @@ span{
     line-height: 1.1;
     margin-bottom: 20px;
     font-weight: 700;
-    
+
 }
 
 #subtitulo{
     font-size: 18px;
     margin-bottom: 30px;
     line-height: 1.7;
-    max-width: 650px;
+    max-width: 700px;
     color: #cccccc;
 }
 
 /*Estilização Buttons/link*/
 #hero-buttons {
     display: flex;
+    justify-content: center;
     gap: 20px;
 }
 
 #hero-buttons a {
     display: inline-block;
-
+    margin-top: 15px;
     padding: 10px 18px;
     background-color: #53BF4A;
     color: #040E0D;
@@ -243,29 +249,13 @@ span{
     font-family: inherit;
 }
 
-#hero-buttons a:first-child{
-    color: #ffffff;
-    background-color: #53BF4A;
-    border: 1px solid #53BF4A;
-}
-
-#hero-buttons a:first-child:hover {
-    background-color: transparent;
-    color: #53BF4A;
-}
-
-#hero-buttons a:last-child{
-    color: #FFFFFF;
-    background-color: transparent;
-    border: 1px solid #e8e9e7;
-}
-#hero-buttons a:last-child:hover {
-    background-color: #FFFFFF;
-    color: #040d0c;
+#hero-buttons a:hover {
+    background-color: #70D467;
 }
 
 .tech-icons {
     display: flex;
+    justify-content: center;
     gap: 20px;
     font-size: 40px;
 }
@@ -277,201 +267,26 @@ h2{
     color: #cccccc;
 }
 
-.fa-html5 { 
+.fa-html5 {
     color: #E34F26;
 }
-.fa-css3-alt { 
-    color: #1572B6; 
+.fa-css3-alt {
+    color: #1572B6;
 }
-.fa-js { 
-    color: #F7DF1E; background: #000; 
+.fa-js {
+    color: #F7DF1E; background: #000;
 }
-.fa-react { 
-    color: #61DAFB; 
+.fa-react {
+    color: #61DAFB;
 }
 .fa-node-js {
-    color: #339933; 
-}
-
-/*Lado Direito*/
-
-.notebook-screen{
-    width: 480px;
-    height: 300px;
-    background-color: #101C15;
-    border: 2px solid #53BF4A;
-    border-radius: 12px;
-    padding: 20px;
-    box-shadow: 0 0 15px #53BF4A, 0 0 35px rgba(83, 191, 74, 0.5);
-}
-
-.code-window{
-    width: 100%;
-    height: 100%;
-    background-color: #08110E;
-    border-radius: 6px;
-    overflow: hidden;
-    background: linear-gradient(145deg, #08110E, #101C15);
-}
-
-.code-header{
-    height: 35px;
-    background-color: #14221a;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0 12px;
-    border-bottom: 1px solid rgba(83, 191, 74, 0.2);
-}
-
-.code-header span:nth-child(1) { 
-    color: #53BF4A;
-}
-.code-header span:nth-child(2) { 
-    color: #E5B848;
-}
-.code-header span:nth-child(3) {
-    color: #E05252;
-}
-
-.code-content {
-    padding: 20px;
-    color: #B5D9B5;
-    font-family: monospace;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.code-content p {
-    font-family: monospace;
-    margin-bottom: 15px;
-}
-
-.notebook-base{
-    width: 530px;
-    height: 15px;
-    background: linear-gradient(90deg, #26352C, #53BF4A, #26352C);
-    border-radius: 0 0 12px 12px;
-    margin: 0 auto;
-    box-shadow: 0 5px 12px rgba(83, 191, 74, 0.25);
-}
-.notebook {
-    width: 530px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.35));
-}
-
-/* Cores do código - estilo VS Code */
-
-.code-keyword {
-    color: #C586C0;
-}
-
-.code-string {
-    color: #CE9178;
-}
-
-.code-language {
-    color: #4EC9B0;
-}
-
-.code-function {
-    color: #DCDCAA;
-}
-
-
-/* ANIMAÇÃO DE DIGITAÇÃO */
-
-.typing,
-.typing-2,
-.typing-3 {
-    max-width: 0;
-    overflow: hidden;
-    white-space: nowrap;
-    border-right: 2px solid #53BF4A;
-}
-
-/* Primeira linha */
-.typing {
-    animation:
-        digitar 3s steps(35) forwards,
-        cursor 0.7s step-end infinite;
-}
-
-/* Segunda linha */
-.typing-2 {
-    animation:
-        digitar 3s steps(35) 3.2s forwards,
-        cursor 0.7s step-end 3.2s infinite;
-}
-
-/* Terceira linha */
-.typing-3 {
-    animation:
-        digitar 3s steps(35) 6.4s forwards,
-        cursor 0.7s step-end 6.4s infinite;
-}
-
-/* Efeito de digitação */
-@keyframes digitar {
-    from {
-        max-width: 0;
-    }
-
-    to {
-        max-width: 100%;
-    }
-}
-
-/* Cursor piscando */
-@keyframes cursor {
-    50% {
-        border-color: transparent;
-    }
-}
-
-
-#hero-left, #hero-right{
-    flex: 1;
-}
-
-#hero-right{
-    background-color: #040d0c;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    padding: 0 80px;
-
-}
-
-#hero-right::before {
-    content: "";
-
-    position: absolute;
-
-    width: 90px;
-    height: 70px;
-
-    top: 10%;
-    right: 12%;
-
-    background: radial-gradient(
-        circle,
-        #53BF4A 2px,
-        transparent 2px
-    );
-
-    background-size: 15px 15px;
+    color: #339933;
 }
 
 /*Estilização Sobre*/
 
 #sobre{
-    padding: 20px 0; 
+    padding: 20px 0;
     display: flex;
     background-color: #0e1d1d;
 }
@@ -528,9 +343,9 @@ h2{
 
 #sobre-texto{
     font-size: 17px;
-    line-height: 1.7;
+    line-height: 1.8;
     max-width: 550px;
-    color: #cccccc;
+    color: #CCCCCC;
     text-align: justify
 }
 
@@ -907,30 +722,12 @@ h2{
         padding: 0 40px;
     }
 
-    #hero-right {
-        padding: 0 30px;
-    }
-
     #hero-left h1 {
         font-size: 48px;
     }
 
     #subtitulo {
         font-size: 16px;
-    }
-
-    .notebook {
-        width: 100%;
-        max-width: 450px;
-    }
-
-    .notebook-screen {
-        width: 90%;
-        height: 270px;
-    }
-
-    .notebook-base {
-        width: 100%;
     }
 
     /* SOBRE */
@@ -1039,13 +836,13 @@ h2{
     #hero-container {
         height: auto;
         min-height: calc(100vh - 80px);
-        flex-direction: column;
     }
 
     #hero-left {
         width: 100%;
-        padding: 70px 25px 40px;
-        text-align: left;
+        padding: 70px 25px 60px;
+        text-align: center;
+        align-items: center;
     }
 
     #hero-left h1 {
@@ -1058,6 +855,7 @@ h2{
     }
 
     #hero-buttons {
+        justify-content: center;
         flex-wrap: wrap;
         gap: 12px;
     }
@@ -1070,40 +868,6 @@ h2{
         font-size: 32px;
         gap: 16px;
         flex-wrap: wrap;
-    }
-
-    #hero-right {
-        width: 100%;
-        padding: 30px 20px 60px;
-    }
-
-    #hero-right::before {
-        display: none;
-    }
-
-    .notebook {
-        width: 100%;
-        max-width: 530px;
-    }
-
-    .notebook-screen {
-        width: 90%;
-        height: 230px;
-        padding: 12px;
-    }
-
-    .notebook-base {
-        width: 100%;
-        max-width: 530px;
-    }
-
-    .code-content {
-        padding: 12px;
-        font-size: 12px;
-    }
-
-    .code-content p {
-        font-size: 12px;
     }
 
     /* SOBRE */
@@ -1224,7 +988,7 @@ h2{
 @media (max-width: 480px) {
 
     #hero-left {
-        padding: 55px 20px 35px;
+        padding: 55px 20px 45px;
     }
 
     #hero-left h1 {
@@ -1233,19 +997,6 @@ h2{
 
     #subtitulo {
         font-size: 15px;
-    }
-
-    .notebook-screen {
-        height: 200px;
-    }
-
-    .code-content {
-        font-size: 10px;
-        padding: 10px;
-    }
-
-    .code-content p {
-        font-size: 10px;
     }
 
     #sobre-titulo {

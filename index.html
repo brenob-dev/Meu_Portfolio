@@ -3,16 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
+    <meta name="description" content="Portfólio de Breno Barbosa, desenvolvedor Front-End em formação. Projetos com HTML, CSS, JavaScript, React e C#.">
+    <meta name="theme-color" content="#040E0D">
     <title>Portfólio - Breno Barbosa</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
     <script src="script.js" defer></script>
 </head>
 <body>
+
+<!-- HEADER -->
 <header id="header">
     <div id="logo">
-        <i class="fa-solid fa-code"></i>
+        <i class="fa-solid fa-code" aria-hidden="true"></i>
         <a href="#hero-container">BRENO <span>DEV</span></a>
     </div>
 
@@ -29,272 +35,227 @@
         </ul>
     </nav>
 </header>
-    <main>
-        <!--Container -->
-        <section id="hero-container">
 
-            <!--Conteúdo esquerdo -->
-            <div id="hero-left">
+<main>
 
-                <p class="tema">Desenvolvedor Front-End</p>
+    <!-- HOME -->
+    <section id="hero-container">
 
-                <h1>Olá, eu sou o <span>Breno</span></h1>
+        <div id="hero-left">
 
-                <p id="subtitulo">Desenvolvedor em formação, focado em transformar ideias em aplicações web modernas, eficientes e intuitivas.
+            <p class="tema">Desenvolvedor Front-End</p>
+
+            <h1>Olá, eu sou o <span>Breno</span></h1>
+
+            <p id="subtitulo">
+                Desenvolvedor em formação, focado em transformar ideias em aplicações web modernas, eficientes e intuitivas.
                 Dedico-me diariamente ao estudo de novas tecnologias para entregar projetos com alta qualidade e performance.
-                </p>
-
-                <div id="hero-buttons">
-                    <a href="#">Ver meus Projetos</a>
-                    <a href="#">Download CV</a>
-                </div>
-
-                <h2>Tecnologias que utilizo</h2>
-
-                <div class="tech-icons">
-                    <i class="fa-brands fa-html5"></i>
-                    <i class="fa-brands fa-css3-alt"></i>
-                    <i class="fa-brands fa-js"></i>
-                    <i class="fa-brands fa-react"></i>
-                </div>
-            </div>
-
-            <!--Conteúdo Direito -->
-            <div id="hero-right">
-                <div class="notebook">
-
-        <!-- Tela do notebook -->
-        <div class="notebook-screen">
-
-            <!-- Janela do editor de código -->
-            <div class="code-window">
-
-                <!-- Cabeçalho do editor -->
-                <div class="code-header">
-                    <span>●</span>
-                    <span>●</span>
-                    <span>●</span>
-                </div>
-
-                <!-- Código exibido na tela -->
-                
-                <div class="code-content">
-
-                    <p class="typing">
-                        <span class="code-keyword">const</span> developer = <span class="code-string">"Breno"</span>;
-                    </p>
-
-                    <p class="typing typing-2">
-                        <span class="code-language">HTML | CSS | JavaScript</span>
-                    </p>
-
-                    <p class="typing typing-3">
-                        <span class="code-function">console.log</span>(<span class="code-string">"Olá, mundo!"</span>);
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Base do notebook -->
-        <div class="notebook-base"></div>
-
-            </div>
-        </section>
-
-        <!--SOBRE-->
-
-        <section id="sobre">
-
-            <!--Conteúdo Esquerdo (visual)-->
-                <div id="sobre-left">
-                    <div id="sobre-circle">
-                        <img src="assets/Avatar_Neon_Transparente.png" alt="Imagem do Perfil">
-                    </div>
-                    
-                </div>
-
-            <!--Conteúdo Direito (texto)-->
-            <div id="sobre-right">
-
-                <p class="tema">Sobre mim</p>
-
-                <h2 id="sobre-titulo">Quem é o <span>Breno</span></h2>
-
-                <p id="sobre-texto">
-                    Sou desenvolvedor Front-End em formação, apaixonado por transformar ideias em interfaces funcionais e agradáveis de usar. 
-                    Comecei minha jornada na programação buscando entender como as coisas funcionam por trás das telas que uso todos os dias, e hoje dedico boa parte do meu tempo estudando HTML, CSS, JavaScript, React e C#.
-                </p>
-
-                <p id="sobre-texto">
-                    Acredito que código bom é aquele que resolve problemas reais de forma simples. Estou sempre em busca de aprender novas tecnologias e boas práticas para crescer como profissional e entregar projetos com qualidade.
-                </p>
-
-            </div>
-        </section>
-
-        <section id="projetos">
-
-    <p class="tema tema-centro">Meu Trabalho</p>
-
-    <h2 id="projetos-titulo">
-        Meus <span>Projetos</span>
-    </h2>
-
-    <div id="projetos-grid">
-
-        <!-- CARD 1 - SABires -->
-        <div class="projeto-card">
-
-            <div class="projeto-imagem">
-                <img src="assets/Sabires.png" alt="Tela do projeto Sabires">
-            </div>
-
-            <div class="projeto-conteudo">
-
-                <h3>Sabires</h3>
-
-                <p>
-                    Plataforma acadêmica que conecta estudantes de diferentes regiões,
-                    permitindo compartilhar conhecimentos e interagir.
-                </p>
-
-                <div class="projeto-tecnologias">
-                    <span><i class="devicon-react-original colored"></i> React</span>
-                    <span><i class="devicon-typescript-original colored"></i> TypeScript</span>
-                    <span><i class="devicon-csharp-plain colored"></i> C#</span>
-                    <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
-                </div>
-
-                <span class="projeto-status">Em desenvolvimento</span>
-
-                <a href="#" class="projeto-link">Ver projeto</a>
-
-            </div>
-
-        </div>
-
-        <!-- CARD 2 - TRACKBEAT -->
-        <div class="projeto-card">
-
-            <div class="projeto-imagem">
-                <span>Imagem do projeto</span>
-            </div>
-
-            <div class="projeto-conteudo">
-
-                <h3>TrackBeat</h3>
-
-                <p>
-                    Landing Page de uma plataforma de gerenciamento de entregas,
-                    com foco em monitoramento, organização e controle logístico.
-                </p>
-
-                <div class="projeto-tecnologias">
-                    <span><i class="devicon-html5-plain colored"></i> HTML</span>
-                    <span><i class="devicon-css3-plain colored"></i> CSS</span>
-                    <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
-                </div>
-
-                <button type="button" class="projeto-link" id="abrir-trackbeat">Detalhes</button>
-
-                <a href="#" class="projeto-link">Ver projeto</a>
-
-            </div>  
-
-        </div>
-
-    </div>
-
-    <!-- MODAL TRACKBEAT -->
-    <div class="modal" id="modal-trackbeat" aria-hidden="true">
-
-        <div class="modal-conteudo">
-
-            <button type="button" class="modal-fechar" id="fechar-trackbeat">
-                &times;
-            </button>
-
-            <h2>TrackBeat</h2>
-
-            <p>
-                Projeto acadêmico de uma plataforma de gerenciamento de entregas,
-                desenvolvido com foco no monitoramento e controle logístico.
             </p>
 
-            <p>
-                A proposta é oferecer uma interface intuitiva para facilitar
-                o acompanhamento das entregas e a organização das informações.
-            </p>
+            <div id="hero-buttons">
+                <a href="#projetos">Ver meus Projetos</a>
+                <a href="assets/Breno Barbosa Guimarães Santos.pdf" download="Breno Barbosa Guimarães Santos.pdf">Download CV</a>
+            </div>
+
+            <h2>Tecnologias que utilizo</h2>
+
+            <div class="tech-icons">
+                <i class="fa-brands fa-html5" title="HTML5" aria-label="HTML5"></i>
+                <i class="fa-brands fa-css3-alt" title="CSS3" aria-label="CSS3"></i>
+                <i class="fa-brands fa-js" title="JavaScript" aria-label="JavaScript"></i>
+                <i class="fa-brands fa-react" title="React" aria-label="React"></i>
+                <i class="devicon-postgresql-plain colored" title="PostgreSQL" aria-label="PostgreSQL"></i>
+            </div>
 
         </div>
-
-    </div>
 
     </section>
 
-<!-- CONTATOS -->
+    <!-- SOBRE -->
+    <section id="sobre">
 
-<section id="contatos" class="contact">
+        <div id="sobre-left">
+            <div id="sobre-circle">
+                <img src="assets/Avatar_Neon_Transparente.png" alt="Avatar do Breno">
+            </div>
+        </div>
 
-    <div class="container-interface">
+        <div id="sobre-right">
 
-        <div class="txt-contact">
+            <p class="tema">Sobre mim</p>
 
-            <h1>Entre em Contato</h1>
+            <h2 id="sobre-titulo">Quem é o <span>Breno</span></h2>
 
-            <p>
-                <i class="fa-solid fa-envelope"></i>
-                <a href="mailto:brenobarbosa2000@outlook.com">
-                    brenobarbosa2000@outlook.com
-                </a>
+            <p class="sobre-texto">
+                Sou desenvolvedor Front-End em formação, apaixonado por transformar ideias em interfaces funcionais e agradáveis de usar.
+                Comecei minha jornada na programação buscando entender como as coisas funcionam por trás das telas que uso todos os dias, e hoje dedico boa parte do meu tempo estudando HTML, CSS, JavaScript, React e C#.
             </p>
 
-            <p class="contact-description">
-                Tem um projeto em mente, uma oportunidade ou deseja
-                trocar uma ideia sobre tecnologia?
-
-                Será um prazer conversar com você. Envie uma mensagem
-                pelo formulário ao lado!
+            <p class="sobre-texto">
+                Acredito que código bom é aquele que resolve problemas reais de forma simples. Estou sempre em busca de aprender novas tecnologias e boas práticas para crescer como profissional e entregar projetos com qualidade.
             </p>
-
-            <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn de Breno Barbosa">
-                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-            </a>
-
-            <a href="https://github.com/brenob-dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub de Breno Barbosa">
-                <i class="fa-brands fa-github" aria-hidden="true"></i>
-            </a>
 
         </div>
 
-        <form action="#">
+    </section>
 
-            <label for="nome">Nome</label>
-            <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required >
+    <!-- PROJETOS -->
+    <section id="projetos">
 
-            <label for="email">E-mail</label>
-            <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required >
+        <p class="tema tema-centro">Meu Trabalho</p>
 
-            <label for="mensagem">Mensagem</label>
-            <textarea name="mensagem" id="mensagem" placeholder="Em que posso ajudar?" rows="5" required></textarea>
+        <h2 id="projetos-titulo">Meus <span>Projetos</span></h2>
 
-            <button type="submit">Enviar</button>
+        <div id="projetos-grid">
 
-        </form>
+            <!-- CARD 1 - SABIRES -->
+            <div class="projeto-card">
 
-    </div>
+                <div class="projeto-imagem">
+                    <img src="assets/Sabires.png" alt="Tela do projeto Sabires">
+                </div>
 
-</section>
+                <div class="projeto-conteudo">
 
-    </main>
+                    <h3>Sabires</h3>
+
+                    <p>
+                        Plataforma acadêmica que conecta estudantes de diferentes regiões,
+                        permitindo compartilhar conhecimentos e interagir.
+                    </p>
+
+                    <div class="projeto-tecnologias">
+                        <span><i class="devicon-react-original colored"></i> React</span>
+                        <span><i class="devicon-typescript-plain colored"></i> TypeScript</span>
+                        <span><i class="devicon-csharp-plain colored"></i> C#</span>
+                        <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+                    </div>
+
+                    <span class="projeto-status">Em desenvolvimento</span>
+
+                    <a href="#" class="projeto-link">Ver projeto</a>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 - TRACKBEAT -->
+            <div class="projeto-card">
+
+                <div class="projeto-imagem">
+                    <span>Imagem do projeto</span>
+                </div>
+
+                <div class="projeto-conteudo">
+
+                    <h3>TrackBeat</h3>
+
+                    <p>
+                        Landing Page de uma plataforma de gerenciamento de entregas,
+                        com foco em monitoramento, organização e controle logístico.
+                    </p>
+
+                    <div class="projeto-tecnologias">
+                        <span><i class="devicon-html5-plain colored"></i> HTML</span>
+                        <span><i class="devicon-css3-plain colored"></i> CSS</span>
+                        <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    </div>
+
+                    <button type="button" class="projeto-link" id="abrir-trackbeat">Detalhes</button>
+
+                    <a href="#" class="projeto-link">Ver projeto</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MODAL TRACKBEAT -->
+        <div class="modal" id="modal-trackbeat" aria-hidden="true">
+
+            <div class="modal-conteudo">
+
+                <button type="button" class="modal-fechar" id="fechar-trackbeat" aria-label="Fechar">
+                    &times;
+                </button>
+
+                <h2>TrackBeat</h2>
+
+                <p>
+                    Projeto acadêmico de uma plataforma de gerenciamento de entregas,
+                    desenvolvido com foco no monitoramento e controle logístico.
+                </p>
+
+                <p>
+                    A proposta é oferecer uma interface intuitiva para facilitar
+                    o acompanhamento das entregas e a organização das informações.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATOS -->
+    <section id="contatos" class="contact">
+
+        <div class="container-interface">
+
+            <div class="txt-contact">
+
+                <h1>Entre em Contato</h1>
+
+                <p>
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <a href="mailto:brenobarbosa2000@outlook.com">brenobarbosa2000@outlook.com</a>
+                </p>
+
+                <p class="contact-description">
+                    Tem um projeto em mente, uma oportunidade ou deseja
+                    trocar uma ideia sobre tecnologia?
+
+                    Será um prazer conversar com você. Envie uma mensagem
+                    pelo formulário ao lado!
+                </p>
+
+                <a href="https://www.linkedin.com/in/breno-barbosa-bb44571a0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn de Breno Barbosa">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+
+                <a href="https://github.com/brenob-dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub de Breno Barbosa">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+            <form action="#">
+
+                <label for="nome">Nome</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea name="mensagem" id="mensagem" placeholder="Em que posso ajudar?" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
 </body>
 </html>
